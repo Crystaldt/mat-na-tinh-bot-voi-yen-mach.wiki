@@ -33,4 +33,4 @@ Mình cho thêm mật ong vì trong mật ong có kali, magie, canxi giúp da t�
 * Hỗ hợp có thể sử dụng trong vòng 3 ngày nếu bảo quản trong tủ lạnh
 * Sau khi đắp mặt nạ thì tránh tiếp xúc với ánh nắng mặt trời. Riêng mình thì mình hay đắp mặt nạ buổi tối rồi đi ngủ luôn.
 Hi vọng bài viết sẽ giúp mang lại cho bạn làn da trắng hồng, mịn màng, căn khỏe không tỳ vết. Tuy nhiên bạn lưu ý là phải kiên trì nhé, mình thì sửa dụng hơn 1 tháng là có kết quả rồi. Thời gian đầu thì mình siêng lắm 3 lần/ tuần, giờ thì 2 lần/ tuần thôi nhưng mình vẫn giữa được làn da mịn màng và sạch mụn đấy! Chúc các bạn thành công!
-Link:https://github.com/Crystaldt/mat-na-tinh-bot-voi-yen-mach
+Link:https://github.com/Crystaldt/mat-na-tinh-bot-voi-yen-mach/wiki
