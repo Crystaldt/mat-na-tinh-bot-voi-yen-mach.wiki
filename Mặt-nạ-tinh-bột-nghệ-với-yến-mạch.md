@@ -5,7 +5,7 @@ Hiện nay, [Mặt nạ tinh bột nghệ với yến mạch](https://tinhbotngh
 Bởi vì công dụng của tinh bột nghệ mà sản phẩm này được nhiều người tin dùng để chữa các vết sẹo, làm lành da bị tổn thương rất tốt. Còn yến mạch là ngũ cốc xuất xứ từ xứ lạnh có khả năng giúp tẩy tế bào chết, làm mềm da, chống lão hóa.
 Sự kết hợp của tinh bột nghệ và yến mạch sẽ mang lại một làn da sáng, trắng hồng hào, mịn màng và ngăn ngừa mụn trứng cá. Đặc biệt bạn không cần phải lo lắng vì mặt nạ này phù hợp với mọi loại da.
 
-->>> Xem thêm: [Tinh bột nghệ pha sắn](https://www.facebook.com/permalink.php?story_fbid=1134339956701007&id=1134336480034688)
+->>> Xem thêm: [Tinh bột nghệ kết hợp với sữa tươi không đường](https://www.linkedin.com/pulse/tinh-bot-nghe-ket-hop-voi-sua-tuoi-khong-duong-crystal-dt/)
 
 Công dụng thật tuyệt vời cho phái đẹp phải không các bạn? Vậy cách làm và sử dụng như thế nào? Chúng ta cùng tìm hiểu sau đây.
 
